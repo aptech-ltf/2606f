@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Rotate Practice</title>
+    <style>
+        /* Parent container jismein perspective zaroori hai */
+        .scene {
+            width: 200px;
+            height: 200px;
+            perspective: 800px; /* 3D depth create karne ke liye */
+            margin: 100px auto;
+        }
+
+        .box {
+            width: 100%;
+            height: 100%;
+            background-color: #ec4899;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border-radius: 12px;
+            
+            /* Smooth transition */
+            transition: transform 0.8s ease;
+        }
+
+        /* Hover par element Y-axis par 180 degrees ghoom jaye ga */
+        .scene:hover .box {
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="scene">
+        <div class="box">Flip Me</div>
+    </div>
+</body>
+</html>

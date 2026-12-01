@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Flip</title>
+    <style>
+        /* Card Container - Yahan perspective set karna zaroori hai */
+        .card-container {
+            width: 150px;
+            height: 300px;
+            perspective: 1000px; /* 3D depth effect ke liye */
+        }
+
+        /* Main Card */
+        .card {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        /* Hover karne par card flip hoga */
+        .card-container:hover .card {
+            transform: rotateY(180deg);
+        }
+
+        /* Card ki Front aur Back sides ki common styling */
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            /* backface-visibility: hidden; Flip hone par peeche ka hiss dikhayi na de */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: sans-serif;
+        }
+
+        /* Front Side */
+        .card-front {
+            background-color: brown;
+        }
+
+        /* Back Side - Is ko pehle se 180deg rotate kar ke rakha hai */
+        .card-back {
+            background-color: darkslategrey;
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <div class="card">
+            <!-- Front Side -->
+            <div class="card-front">
+                <h1>Front</h1>
+            </div>
+            <!-- Back Side -->
+            <div class="card-back">
+                <h1>Back Text</h1>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

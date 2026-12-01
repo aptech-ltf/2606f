@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transform Origin Practice</title>
+    <style>
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: #8b5cf6;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border-radius: 8px;
+            margin: 100px auto;
+            transition: transform 0.6s ease;
+            
+            /* Yahan hum ne pivot point ko top-left corner par set kar diya hai */
+            transform-origin:bottom right;
+        }
+
+        .box:hover {
+            transform: rotate(60deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Origin Demo</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Task 1: Style & Text Modification
+Sawaal: Ek HTML file banayein jisme ek <h2> tag ho aur usko koi id (misal ke tor par "title") dein, aur sath hi ek button banayein jiska text "Style Badlo" ho. Jab student us button par click kare, toh JavaScript ke zariye <h2> ka text badal kar "DOM Learning in Progress" ho jaye aur uska color red ya green ho jaye.
+
+Task 2: Dynamic Image / Attribute Change (Bulb Switch)
+Sawaal: Ek webpage banayein jisme ek <img> tag ho jo shuru mein ek off bulb ki image dikhaye (aap koi bhi image URL use kar sakte hain). Neeche do buttons banayein: ek "Turn ON" aur doosra "Turn OFF". Jab user "Turn ON" par click kare toh image ka src attribute badal jaye aur on bulb ki image show ho, aur jab "Turn OFF" par click kare toh wapas off bulb ki image aa jaye.
+
+Task 3: Element Show & Hide (Visibility Toggle)
+Sawaal: Ek paragraph (<p>) banayein jisme koi hidden message likha ho aur ek button banayein jiska naam "Show / Hide" ho. JavaScript ka function likhein jo yeh check kare ke agar paragraph visible hai (display block hai) toh usko hide (display: none) karde, aur agar hidden hai toh usko wapas show karde.
+
+Task 4: Input Value Read Karna aur Display Karna
+Sawaal: Ek text input (<input type="text">) banayein jisme placeholder ho "Apna naam likhein" aur sath ek button ho "Submit". Niche ek khali <h3> tag rakhein. Jab user input box mein apna naam likh kar button par click kare, toh JavaScript us input ki value read kare aur <h3> ke andar print karde: "Welcome, [User ka naam]!".
+
+Task 5: Naya Element Add Karna (createElement & appendChild)
+Sawaal: Ek unordered list (<ul>) banayein jisme pehle se 2 ya 3 list items (<li>) maujood hon, aur ek button ho "Add New Item". Jab student us button par click kare, toh JavaScript ki madad se ek naya <li> element runtime par create ho (jisme likha ho "Naya Task Added") aur woh appendChild() method ke zariye pehle wali list ke aakhir mein add ho jaye.

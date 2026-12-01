@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>/* Syntax: property | duration | timing-function | delay */
+button {
+  background-color: blue;
+  transition: background-color 0.3s ease 0s;
+}
+
+button:hover {
+  background-color: red; /* Blue se Red hone mein 0.3 seconds lagenge */
+}
+
+
+.overline-link {
+  position: relative;
+  text-decoration: none;
+  color: #333;
+  font-size: 20px;
+  padding-top: 8px;
+}
+
+/* Overline line create karna */
+.overline-link::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px; /* Line ki thickness */
+  background-color: #007bff; /* Line ka color */
+  
+  /* Initial State: Line ki width 0 (hidden) hogi */
+  transform: scaleX(0);
+  transform-origin: center; /* Animation left se shuru hogi */
+  
+  /* Transition property */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Hover karne par line poori show hogi */
+.overline-link:hover::before {
+  transform: scaleX(1);
+}
+</style>
+</head>
+<body>
+    <button>testing</button>
+
+
+    <a href="#" class="overline-link">Hover Me</a>
+</body>
+</html>

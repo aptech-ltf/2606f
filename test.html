@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Transform Demo</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Perspective container jo 3D depth create karega */
+        .scene {
+            width: 320px;
+            height: 400px;
+            perspective: 1000px; 
+        }
+
+        /* Card container jo rotate hoga */
+        .card {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.8scubic-bezier(0.175, 0.885, 0.32, 1.275); 
+            cursor: pointer;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+            border-radius: 16px;
+        }
+
+        /* Hover karne par card 180 degrees rotate ho jayega */
+        .scene:hover .card {
+            transform: rotateY(180deg) scale(1.05);
+        }
+
+        /* Front aur Back faces ki common styling */
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden; /* Pichla hissa chupane ke liye */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 16px;
+            color: white;
+            padding: 20px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .card-front {
+            background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+        }
+
+        .card-back {
+            background: linear-gradient(135deg, #10b981, #047857);
+            transform: rotateY(180deg); /* Back face ko pehle se 180 degree ghuma kar rakha hai */
+        }
+
+        h2 { margin: 0 0 10px 0; font-size: 24px; }
+        p { margin: 0; font-size: 14px; opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+    <div class="scene">
+        <div class="card">
+            <div class="card-face card-front">
+                <h2>Front Side</h2>
+                <p>Advanced 3D Transform Demo<br>Hover karne ke liye mouse layein!</p>
+            </div>
+            <div class="card-face card-back">
+                <h2>Back Side</h2>
+                <p>Yeh card `rotateY`, `perspective`, aur `backface-visibility` ki madad se design kiya gaya hai.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

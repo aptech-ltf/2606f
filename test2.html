@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Translate Practice</title>
+    <style>
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: #3b82f6;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: sans-serif;
+            border-radius: 8px;
+            /* Smooth animation ke liye transition zaroori hai */
+            transition: transform 1s ease; 
+        }
+
+        /* Jab mouse box par aaye ga toh yeh transform apply hoga */
+        .box:hover {
+            /* transform: translate(100px, 50px); /* X-axis par 100px aur Y-axis par 50px move hoga */
+            /* transform:scale(0.5); 
+            transform:rotate(360deg);
+            transform:skew(20deg,10deg); */
+
+
+            /* transform:translate(100px,100px) scale(1.5) rotate(90deg) skew(20deg,30deg); */
+            transform: rotateY(180deg);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Hover Me!</div>
+</body>
+</html>

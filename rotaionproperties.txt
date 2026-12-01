@@ -1,0 +1,8 @@
+transfrom : translate make box to move ahead (x,y)
+transfrom : scale make box to big/small  (1.2),(-0.5)
+transfrom : rotate make box to move round  (45deg)
+transfrom : skew make box to change angle (10deg,20deg)
+
+
+tranform-origin: change origin point from where element rotates transform-origin:top left
+transform:rotate(45deg,30deg)

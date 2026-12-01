@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card-container {
+  perspective: 1000px; /* 3D depth ke liye */
+}
+
+.card {
+  width: 250px;
+  height: 300px;
+  background: #2b2d42;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  
+  /* MAIN PROPERTY: Iske bina button card ke andar flat dhas jayega */
+  transform-style: preserve-3d; 
+  
+  transition: transform 0.5s;
+}
+
+.badge {
+  background: #ff0054;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  
+  /* Button ko Z-axis par 50px Card se BAHAR nikala */
+  transform: translateZ(90px); 
+}
+
+/* Hover karne par jab card ghoomay ga, button card se aage terta hua dikhay ga */
+.card-container:hover .card {
+  transform: rotateY(30deg) rotateX(15deg);
+}
+    </style>
+</head>
+<body>
+    <div class="card-container">
+  <div class="card">
+    <h2>Main Card</h2>
+    <!-- Yeh button card se 3D space mein bahar niklega -->
+    <button class="badge">3D Badge</button> 
+  </div>
+</div>
+</body>
+</html>
